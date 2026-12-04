@@ -1,9 +1,9 @@
 {
   "name": "humanizer",
   "private": true,
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "description": "Amazon Humanizer: rewrite AI-sounding text without changing facts, for leadership documents and Rahul PIP writing.",
   "license": "MIT",
-  "repository": "github:blader/humanizer",
+  "repository": "github:TheAgileMind/humanizer",
   "keywords": ["pi-package"],
   "pi": {
     "skills": ["./"]

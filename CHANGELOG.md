@@ -2,7 +2,12 @@
 
 ## Unreleased
 
-- Tightened `SKILL.md` and `README.md` for clarity, concision, and readability. Reworded four "After" examples (§6, §13, §15, §25) so they read naturally and avoid stock academic phrasing.
+- Added Amazon Writing Standard mode for leadership documents and Rahul PIP writing: decision and ask first, Director-to-VP audience, concise narrative body, sourced figures, active voice, defined acronyms, and appendices for method detail.
+- Restored the no-invention rule for this fork. Rewrites preserve facts, numbers, names, dates, owners, quotes, claims, `[TBD]`, source links, IDs, paths, code, frontmatter, data, and link targets.
+- Added `tests/test_amazon_guardrails.py` for Amazon-specific rules, detector-safe purpose, attribution, and source preservation.
+- Updated fork metadata and attribution without changing the MIT license.
+
+
 - Added "the part" as a stand-in to §4: "the hard part is X" stages X, and "the part that doesn't" or "the part worth sharing" points at something the text never names (#338).
 - `scripts/validate-package.py` now fails when a pattern number appears twice in `SKILL.md` or in the README tables. Before, the second one replaced the first and the check passed (#340).
 - Informal human text is no longer over-edited. Chat messages, rants, and angry reviews keep their lowercase, abbreviations, fragments, and blunt openers. A lone tell is not enough there (§22 chatbot residue excepted); two unrelated tells make the whole text a rewrite target. Anger keeps its strength, and "tried X" stays "tried X" (#318).

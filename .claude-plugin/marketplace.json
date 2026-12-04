@@ -5,7 +5,7 @@
     "name": "blader",
     "url": "https://github.com/blader"
   },
-  "description": "Install Humanizer as a Claude plugin.",
+  "description": "Amazon Humanizer fork with source-preserving leadership writing rules.",
   "plugins": [
     {
       "name": "humanizer",
